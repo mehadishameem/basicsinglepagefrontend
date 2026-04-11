@@ -39,6 +39,7 @@ nav .navlink ul li{
 }
 
 nav button{
+    border: none;
     min-width: 164px;
     min-height: 44px;
     background-color: #469165;
@@ -166,7 +167,7 @@ nav button{
 .banner .banner-btns .btnstart .arrow{
     height: 20px;
     width: 20px;
-    background:url(assets/ArrowRight.png)
+    background: url(assets/ArrowRight.png);
 }
 .banner .banner-btns .btnsee{
     border: 1px solid white;
@@ -189,7 +190,292 @@ nav button{
     width: 20px;
     
 }
+.problem-section{
+    max-height: 448px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    margin: 0px 120px;
+}
+.problem-section .problem-heading{
+    margin-bottom: 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.problem-section .problem-heading h2{
+    display: flex;
+    
+    font-weight: 700;
+    font-size: 48px;
+    min-height: 116px;
+
+    
+    padding-top: auto;
+    justify-content: center;
+    align-items: end;
+    margin-bottom: 16px;
+}
+.problem-section .problem-heading p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+}
+
+.problem-section .problem-cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+.problem-section .problem-cards .card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 322px;
+    height: 300px;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+}
+.problem-section .problem-cards .icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 60px;
+    background-color: #F95555;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+.problem-section .problem-cards .icon .noteicon{
+    height: 32px;
+    width: 32px;
+    background:url(assets/Vector.png);
+}
+
+.problem-section .problem-cards .cardtitle{
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 16px;
+
+}
+
+.problem-section .problem-cards .card-description{
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 20px;
+    color: #627382;
+    text-align: center;
+    margin-bottom: 45.5px;
+}
+.problem-section .problem-cards  .bookmark{
+    height: 32px;
+    width: 32px;
+    background:url(assets/Bookmarks.png);
+}
+.problem-section .problem-cards  .idea{
+    height: 32px;
+    width: 32px;
+    background:url(assets/Brain.png);
+}
+.problem-section .problem-cards  .forget{
+    height: 32px;
+    width: 32px;
+    background:url(assets/Info.png);
+}
+.offerings{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 840px;
+    padding: 120px 120px;
+    gap: 60px;
+}
+
+.offerings .knowledgeimage{
+    height: 600px;
+    width: 600px;
+    border-radius: 12px;
+    background: url(assets/knowledge.png);
+}
+.offerings .solution-section{
+    min-width: 700px;
+    padding: 102px 0px;
+    
+}
+
+.solution-label{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    color: #30B868;
+    margin-bottom: 16px;
+    background-color: white;
+    
+}
+.offerings .solution-section .solution-title{
+    font-weight: 700;
+    font-size: 48px;
+    margin-bottom: 16px;
+   
+    
+}
+
+.offerings .solution-section .solution-subtitle {
+    font-weight:400 ;
+    font-size: 16px;
+    color: #627382;
+    line-height: 20px;
+    margin-bottom: 40px;
+}
+
+.solution-list{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+
+.list{
+    display: flex;
+    gap:6px ;
+}
+.solution-icon{
+   height: 20px;
+   width: 20px;
+   background: url(assets/CheckCircle.png); 
+}
+
+.earlyaccess{
+    margin: 0px 120px 120px 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F7F6F2;
+}
+.intro{
+    margin: 80px 40px 24px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
 
 
+}
+.earlyaccess-title{
+    font-weight: 700;
+    font-size: 40px;
+}
+.subintro{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #627382;
+    text-align: center;
+}
+.earlyaccess-btn{
+    border: none;
+    width: 194px;
+    height: 52px;
+    color: white;
+    padding: 12px 16px;
+    background-color: #30B868;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    font-weight: 600;
+    font-size: 16px;
+}
 
+.earlyaccess-arrow{
+    display: block;
+    width: 20px;
+    height: 20px;
+    background: url(assets/ArrowRight.png);
+    
+}
+.note{
+    color: #627382;
+    font-weight: 400;
+    font-size: 16px;
+    margin-bottom: 80px;
+}
+
+.footer{
+    min-height: 348px;
+    background-color: #001931;
+    padding: 120px 120px 30px 120px;
+
+}
+
+.logo-links{
+    margin-bottom: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-footer{
+    height: 60px;
+    width: 139px;
+    background: url(assets/logo-footer.png);
+}
+.links{
+    height: 64px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.link-title{
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 28px;
+    color: white;
+}
+.media-link{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.link-circle{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-color: white;
+}
+
+.image{
+    height: 11.5px;
+    width: 11.5px;
+}
+.copyright{
+    border-top: 1px solid rgba(229, 231, 235,0.2);
+    width: 1360px;
+    height:54px;
+    margin: 0px 120px 30px 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: center;
+    font-weight: 24;
+    font-size: 16px;
+    color: white;
+}
 
