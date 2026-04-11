@@ -1,0 +1,195 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.inter-font {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 92px;
+    max-width: 1600px;
+    padding:0px 120px ;
+    margin: 0px auto;
+}
+nav .navlink ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    margin: 34px 0px;
+    gap: 32px;
+   
+}
+nav .logo{
+    margin: 16px 0px;
+    height: 60px;
+    width: 139px;
+}
+nav .navlink ul li{
+    font-size: 16px;
+    font-weight:500;
+    
+}
+
+nav button{
+    min-width: 164px;
+    min-height: 44px;
+    background-color: #469165;
+    border-radius: 4px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12.5px 16px;
+}
+.banner{
+   background-image: url(assets/hero-bg.png);
+   min-height: 674px;
+   padding: 115px 120px  179.5px 120px;
+}
+.banner .banner-content{
+    
+    display: block;
+    justify-content: center;
+    align-items: center;
+        
+}
+
+.banner .earlyaccessbtn{
+    color: #30B868;
+    font-weight: 500;
+    min-height: 35px;
+    font-size: 18px;
+    min-width: fit-content;
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 0px auto 0px auto;
+
+}
+
+.banner .earlyaccessbtn .pointer1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background-color: rgba(48, 184, 104,0.2);
+}
+.banner .earlyaccessbtn .pointer2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background-color:  rgba(48, 184, 104,0.4);
+    
+}
+.banner .earlyaccessbtn .pointer3{
+    height: 6px;
+    width: 6px;
+    border-radius: 50%;
+    background-color: #30B868;
+} 
+ 
+.banner .txt{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.banner .boldtxt{
+    line-height: 82px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 72px;
+    font-weight: 700;
+    margin: 16px 295px;
+}
+
+.banner .boldtxt .whitetxt{
+    color:white;
+}
+.banner .boldtxt .greentxt{
+    color:#30B868;
+}
+.banner .lowercase{
+    margin-bottom: 32px;
+    line-height: 24px;
+    font-size: 18px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+   
+}
+
+.banner .banner-btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    
+}
+.banner .banner-btns .btnstart{
+    padding: 16.5px 16px;
+    border-radius: 4px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+    min-height: 251px;
+    min-height: 52px;
+    background-color: #30B868;
+    color: white;
+
+}
+.banner .banner-btns .btnstart .arrow{
+    height: 20px;
+    width: 20px;
+    background:url(assets/ArrowRight.png)
+}
+.banner .banner-btns .btnsee{
+    border: 1px solid white;
+    border-radius: 4px;
+    padding: 16.5px 16px;
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 16px;
+    min-height: 251px;
+    min-height: 52px;
+    color: white;
+    background-color: transparent;
+
+}
+.banner .banner-btns .btnsee .video{
+    height: 20px;
+    width: 20px;
+    
+}
+
+
+
+
